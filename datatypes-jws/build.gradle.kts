@@ -25,11 +25,7 @@ kotlin {
             }
         }
 
-        val jvmMain by getting {
-            dependencies {
-                api(bouncycastle("bcpkix"))
-            }
-        }
+        val jvmMain by getting
 
         val commonTest by getting
         val jvmTest by getting
