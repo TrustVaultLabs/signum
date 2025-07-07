@@ -1,4 +1,4 @@
-name: Test Common + JVM
+name: Test JVM
 on: [push]
 jobs:
   build:
@@ -13,7 +13,7 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
       - name: Run tests
-        run: ./gradlew allTests
+        run: ./gradlew jvmTest
       - name: Test Report
         uses: dorny/test-reporter@v1
         if: success() || failure()
